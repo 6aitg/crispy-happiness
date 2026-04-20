@@ -1,0 +1,47 @@
+# ============== IDEA 专属配置（必须过滤） ==============
+.idea/
+*.iml
+*.iws
+*.ipr
+*.sublime-project
+*.sublime-workspace
+workspace.xml
+*.idea_modules.xml
+*.idea_modules.iml
+httpRequests/
+
+# ============== 编译/打包输出目录（必须过滤） ==============
+out/
+build/
+target/
+*.jar
+*.war
+*.ear
+*.class
+*.log
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+
+# ============== 数据库/本地敏感配置（必须过滤） ==============
+dataSources.xml
+dataSources.local.xml
+dataSources.loc
+*.properties.local
+*.yml.local
+
+# ============== 系统自动生成的缓存文件（必须过滤） ==============
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ============== 其他临时/无用文件 ==============
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+*.patch
+*.diff
